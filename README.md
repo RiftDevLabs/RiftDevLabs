@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hey there, I'm Rift 👋
 
-<!--
-**RiftDevLabs/RiftDevLabs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student, late-night developer,
+and weekend Minecraft server administrator.
 
-Here are some ideas to get you started:
+I enjoy building automation tools, developing Minecraft
+plugins, and experimenting with Linux servers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech & Tools
+
+- 🐍 Python
+- ☕ Java
+- 🐧 Linux
+- 🐳 Docker
+- 🔧 Bash
+- 📦 Git
+
+## 🎮 When I'm Not Coding
+
+- Building complicated redstone farms
+- Playing competitive Minecraft
+- Gaming under the alias **PhantomRift77**
+- Managing ShadowRealm SMP
+
+## 📌 Currently Working On
+
+- Tournament infrastructure
+- Automated replay synchronization
+- Minecraft server monitoring
+- Network traffic analysis
+
+Most of my experimental projects stay private
+until they're ready for release. 😅
