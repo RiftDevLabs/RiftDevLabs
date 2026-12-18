@@ -1,33 +1,19 @@
-# Hey there, I'm Rift 👋
+# Hey, I'm Rift 👋
 
-Computer science student, late-night developer,
-and weekend Minecraft server administrator.
+Computer science student and weekend developer.
 
-I enjoy building automation tools, developing Minecraft
-plugins, and experimenting with Linux servers.
+I enjoy Minecraft server administration,
+automation and networking.
 
-## 🛠️ Tech & Tools
+## Technologies
 
-- 🐍 Python
-- ☕ Java
-- 🐧 Linux
-- 🐳 Docker
-- 🔧 Bash
-- 📦 Git
+Python • Java • Bash • Linux • Docker
 
-## 🎮 When I'm Not Coding
+## Previous Projects
 
-- Building complicated redstone farms
-- Playing competitive Minecraft
-- Gaming under the alias **PhantomRift77**
-- Managing ShadowRealm SMP
-
-## 📌 Currently Working On
-
-- Tournament infrastructure
-- Automated replay synchronization
 - Minecraft server monitoring
-- Network traffic analysis
+- Tournament replay automation
+- ShadowRealm Archive (retired)
 
-Most of my experimental projects stay private
-until they're ready for release. 😅
+Some of my older projects are still listed
+on my personal website.
