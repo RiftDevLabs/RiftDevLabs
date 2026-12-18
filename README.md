@@ -1,19 +1,21 @@
-# Hey, I'm Rift 👋
+![RiftDevLabs — Server plugins and replay tools. A mint crystal floats above a forest island.](./rift.gif)
 
-Computer science student and weekend developer.
+### Hey, I’m Rift 👋
 
-I enjoy Minecraft server administration,
-automation and networking.
+I build Minecraft plugins for **ShadowRealm**. Most of my projects start with a question from the replay desk, usually some version of *“Can you find the exact tick that happened?”*
 
-## Technologies
+I write the plugins in **Java**, use **Python** to dig through match logs, and keep a small collection of **Bash** scripts for the jobs I forget between tournaments.
 
-Python • Java • Bash • Linux • Docker
+### From the East Arena
 
-## Previous Projects
+**[PhantomSync ↗](https://riftsync.pages.dev/)** · Minecraft Java Edition
 
-- Minecraft server monitoring
-- Tournament replay automation
-- ShadowRealm Archive (retired)
+I built PhantomSync so a reviewer could pick a scoreboard event and jump to the matching moment in a replay. It got its last run during the East Arena semifinal.
 
-Some of my older projects are still listed
-on my personal website.
+### On my test server
+
+- Comparing server ticks with video timestamps when a match starts to lag.
+- Testing world restores before the next tournament.
+- Trying to make a redstone clock that survives a chunk reload.
+
+<sub>Java · Python · Bash · Linux · Git</sub>
